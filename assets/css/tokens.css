@@ -1,0 +1,75 @@
+/* ==========================================================================
+   Wyvern Senpai & Chroma Blade — Design Tokens
+   Paleta retrô-fantasia 16-bits sobre fundo abissal + acentos elementais
+   ========================================================================== */
+
+:root {
+  /* Fundos abissais e superfícies em pedra/ardósia */
+  --bg-abyss: #04102c;
+  --bg-abyss-deep: #02091a;
+  --bg-navy: #08183d;
+  --surface-stone: #111b33;
+  --surface-stone-2: #172442;
+  --surface-stone-3: #1e2d50;
+  --surface-glass: rgba(10, 20, 46, 0.86);
+
+  /* Bordas e metais dourados */
+  --gold-bright: #ffd85c;
+  --gold-primary: #f2b63d;
+  --gold-muted: #b88128;
+  --gold-dark: #6e4814;
+  --border-stone: rgba(162, 186, 232, 0.18);
+  --border-gold: rgba(242, 182, 61, 0.45);
+  --border-gold-strong: rgba(255, 216, 92, 0.78);
+
+  /* Tipografia */
+  --text-primary: #f6f4ef;
+  --text-secondary: #c5d2eb;
+  --text-muted: #8b9cc0;
+  --text-dark: #071024;
+
+  /* Cores das Joias Elementais */
+  --elem-fire: #ff5b36;
+  --elem-fire-soft: rgba(255, 91, 54, 0.16);
+  --elem-water: #38b6ff;
+  --elem-water-soft: rgba(56, 182, 255, 0.16);
+  --elem-earth: #6bd952;
+  --elem-earth-soft: rgba(107, 217, 82, 0.16);
+  --elem-wind: #a678ff;
+  --elem-wind-soft: rgba(166, 120, 255, 0.16);
+  --elem-lightning: #ffe047;
+  --elem-lightning-soft: rgba(255, 224, 71, 0.18);
+  --elem-ice: #6ff0ff;
+  --elem-ice-soft: rgba(111, 240, 255, 0.16);
+  --elem-light: #fff3b8;
+  --elem-light-soft: rgba(255, 243, 184, 0.16);
+
+  /* Estados de combate */
+  --status-win-bg: rgba(18, 66, 38, 0.72);
+  --status-win-border: #47d772;
+  --status-neutral-bg: rgba(74, 56, 18, 0.72);
+  --status-neutral-border: #f0bd38;
+  --status-zero-bg: rgba(76, 22, 28, 0.75);
+  --status-zero-border: #ee555c;
+
+  /* Fontes */
+  --font-display: "Silkscreen", "Press Start 2P", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Espaçamentos e raios */
+  --container-max: 1180px;
+  --header-height: 70px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  /* Sombras */
+  --shadow-card: 0 14px 36px rgba(1, 5, 16, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --shadow-gold: 0 0 0 1px rgba(242, 182, 61, 0.36), 0 12px 32px rgba(2, 8, 26, 0.65);
+
+  /* Z-index */
+  --z-header: 40;
+  --z-drawer: 50;
+  --z-modal: 80;
+}

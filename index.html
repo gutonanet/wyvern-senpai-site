@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Wyvern Senpai — Chroma Blade | Puzzle Tático Elemental 16-bits</title>
+  <meta name="description" content="Portal oficial do estúdio Wyvern Senpai. Conheça Chroma Blade: história de Lara, Alana e Anji, os 7 biomas, tutorial interativo de combate 5×5, galeria de pôsteres e versão jogável no navegador.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Wyvern Senpai — Chroma Blade">
+  <meta property="og:description" content="Domine as Joias Elementais em 7 biomas, enfrente 7 chefes e jogue a Demo Web de Chroma Blade direto no navegador.">
+  <meta property="og:image" content="./assets/img/chroma-blade/feature_graphic_1024x500.png">
+  <link rel="icon" type="image/png" href="./assets/img/chroma-blade/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Silkscreen:wght@400;700&display=swap">
+  <link rel="stylesheet" href="./assets/css/tokens.css">
+  <link rel="stylesheet" href="./assets/css/site.css">
+</head>
+<body data-page="home" data-asset-base="./assets/" data-root-base="./">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="./index.html" aria-label="Wyvern Senpai">
+        <img class="brand-icon pixel-art" src="./assets/img/chroma-blade/icon.png" alt="Chroma Blade" width="40" height="40">
+        <span class="brand-text">
+          <span class="brand-studio">WYVERN SENPAI</span>
+          <span class="brand-sub" data-i18n="brand.studioSub">Estúdio Indie • Pixel Art 16-bits</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <a class="nav-link" href="#historia" data-i18n="nav.story">História</a>
+        <a class="nav-link" href="#biomas" data-i18n="nav.biomes">Biomas &amp; Chefes</a>
+        <a class="nav-link" href="#mecanicas" data-i18n="nav.mechanics">Mecânicas</a>
+        <a class="nav-link" href="#posteres" data-i18n="nav.posters">Pôsteres</a>
+        <a class="nav-link" href="#projetos" data-i18n="nav.projects">Projetos</a>
+        <a class="nav-link" href="./chromablade/index.html" data-i18n="nav.hub">Hub Chroma Blade</a>
+        <a class="nav-link" href="./chromablade/privacy.html" data-i18n="nav.privacy">Privacidade</a>
+        <a class="btn btn-primary btn-sm nav-cta" href="./chromablade/play.html" data-i18n="nav.playNow">Jogar Agora</a>
+      </nav>
+
+      <div class="header-tools">
+        <label class="lang-picker">
+          <span class="sr-only" data-i18n="lang.label">Idioma do site</span>
+          <select class="lang-select" data-lang-select aria-label="Idioma do site"></select>
+        </label>
+        <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" data-i18n="nav.menu">
+          Menu ☰
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="nav-drawer" data-nav-drawer hidden aria-label="Navegação móvel">
+      <a class="nav-link" href="#historia" data-i18n="nav.storyFull">História &amp; Personagens</a>
+      <a class="nav-link" href="#biomas" data-i18n="nav.biomesFull">7 Biomas &amp; Chefes</a>
+      <a class="nav-link" href="#mecanicas" data-i18n="nav.mechanicsFull">Mecânicas &amp; Simulador 5×5</a>
+      <a class="nav-link" href="#posteres" data-i18n="nav.postersFull">Galeria de Pôsteres</a>
+      <a class="nav-link" href="#projetos" data-i18n="nav.projectsFull">Projetos Wyvern Senpai</a>
+      <a class="nav-link" href="./chromablade/index.html" data-i18n="nav.hubFull">Hub Dedicado de Chroma Blade</a>
+      <a class="nav-link" href="./chromablade/privacy.html" data-i18n="nav.privacyFull">Política de Privacidade</a>
+      <a class="btn btn-primary" href="./chromablade/play.html" data-i18n="nav.playBrowser">Jogar no Navegador</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO PRINCIPAL (CHROMA BLADE EM DESTAQUE) -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-studio-banner">
+            <img src="./assets/img/studio/wyvern_senpai_logo_banner.png" alt="Logo oficial Wyvern Senpai Studio" width="290" height="80">
+          </div>
+
+          <span class="eyebrow" data-i18n="hero.eyebrow">Em Teste Fechado • Lançamento 15/12</span>
+          <h1 class="hero-title" data-i18n-html="hero.titleHtml">Recupere a lendária <span>Chroma Blade</span> e salve a ilha!</h1>
+          <p class="hero-desc" data-i18n-html="hero.descHtml">
+            Um puzzle tático elemental em pixel art 16-bits onde <strong>Lara</strong> (guerreira dos elfos superiores), <strong>Alana</strong> (guerreira do povo fera) e <strong>Anji</strong> (o espírito da luz que entra diretamente no combate) atravessam <strong>7 biomas</strong> para livrar a ilha dos monstros invasores e evoluir suas joias elementais ainda jovens.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="./chromablade/play.html" data-i18n="hero.btnPlay">▶ Jogar Demo Web</a>
+            <a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=br.com.wyvernsenpai.chromablade" target="_blank" rel="noopener noreferrer" data-i18n="hero.btnStore">Google Play (Lança 15/12)</a>
+            <a class="btn btn-secondary" href="./chromablade/index.html" data-i18n="hero.btnHub">Hub Chroma Blade</a>
+          </div>
+
+          <div class="hero-shortcuts" aria-label="Atalhos rápidos">
+            <a class="chip-link" href="#historia" data-i18n="nav.storyFull">História &amp; Elenco</a>
+            <a class="chip-link" href="#mecanicas" data-i18n="nav.mechanicsFull">Tutorial &amp; Simulador 5×5</a>
+            <a class="chip-link" href="#posteres" data-i18n="nav.postersFull">Pôsteres &amp; Capturas</a>
+            <a class="chip-link" href="#projetos" data-i18n="nav.projectsFull">Projetos Wyvern Senpai</a>
+          </div>
+
+          <div class="gem-ribbon" aria-label="Ordem oficial das Joias na barra de combate">
+            <span class="gem-pill"><img class="pixel-art" src="./assets/img/chroma-blade/hud/lightning_gem_40.png" alt=""> <span data-i18n="gem.lightning">Raio</span></span>
+            <span class="gem-pill"><img class="pixel-art" src="./assets/img/chroma-blade/hud/ice_gem_40.png" alt=""> <span data-i18n="gem.ice">Gelo</span></span>
+            <span class="gem-pill"><img class="pixel-art" src="./assets/img/chroma-blade/hud/fire_gem_40.png" alt=""> <span data-i18n="gem.fire">Fogo</span></span>
+            <span class="gem-pill"><img class="pixel-art" src="./assets/img/chroma-blade/hud/water_gem_40.png" alt=""> <span data-i18n="gem.water">Água</span></span>
+            <span class="gem-pill"><img class="pixel-art" src="./assets/img/chroma-blade/hud/earth_gem_40.png" alt=""> <span data-i18n="gem.earth">Terra</span></span>
+            <span class="gem-pill"><img class="pixel-art" src="./assets/img/chroma-blade/hud/wind_gem_40.png" alt=""> <span data-i18n="gem.wind">Vento</span></span>
+          </div>
+        </div>
+
+        <aside class="stone-card gold-frame hero-showcase" aria-label="Destaque visual de Chroma Blade">
+          <div class="hero-cover-wrap">
+            <img class="hero-cover-img" src="./assets/img/chroma-blade/chroma_blade_logo.jpg" alt="Arte principal Chroma Blade" width="1024" height="576">
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <span class="stat-value">7</span>
+              <span class="stat-label" data-i18n="hero.stat1">Biomas &amp; Chefes</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">5×5</span>
+              <span class="stat-label" data-i18n="hero.stat2">Grid com Respingo</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value">14</span>
+              <span class="stat-label" data-i18n="hero.stat3">Idiomas no Jogo</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- HISTÓRIA & PERSONAGENS -->
+    <section id="historia" class="section">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow" data-i18n="story.eyebrow">Narrativa Oficial</span>
+          <h2 class="section-title" data-i18n="story.title">História &amp; Personagens</h2>
+          <p class="section-lead" data-i18n="story.lead">
+            Monstros de outro lugar invadiram a ilha, interferindo na magia local enquanto a relíquia sagrada e as grandes joias evoluídas eram roubadas. Como Grande Espírito, Elaine não pode interferir diretamente — por isso convoca Lara e Alana para salvar a ilha.
+          </p>
+        </header>
+
+        <div class="stone-card gold-frame lore-banner">
+          <div>
+            <h3 class="biome-title" style="font-size:1.12rem;margin-bottom:0.5rem;" data-i18n="story.cardTitle">O Chamado de Elaine</h3>
+            <p class="character-bio" data-i18n-html="story.cardBodyHtml">
+              <strong>Elaine</strong>, o Grande Espírito e mestra de todos os elementos, não pode atuar diretamente nos combates. Com o roubo da Chroma Blade e das grandes joias evoluídas, ela concede suas <strong>armas espirituais</strong> (Arco Espiritual e Adagas Gêmeas) e <strong>joias elementais ainda jovens</strong> a <strong>Lara</strong> (guerreira que representa os elfos superiores) e <strong>Alana</strong> (guerreira do povo fera), para que evoluam os poderes elementais batalhando contra os monstros invasores. Mais tarde, <strong>Anji</strong> — por ser um espírito inferior da luz — une-se às lutas diretamente.
+            </p>
+            <blockquote class="quote-box">
+              <span data-i18n="story.quoteText">“As grandes joias evoluídas foram roubadas junto com a Chroma Blade. Por isso, entrego a vocês estas joias elementais ainda jovens: lutem contra os monstros para fazê-las evoluir nas batalhas!”</span>
+              <cite data-i18n="story.quoteCite">— Elaine, Grande Espírito e Mestra de Todos os Elementos</cite>
+            </blockquote>
+          </div>
+          <div class="map-preview-frame">
+            <img src="./assets/img/chroma-blade/map.jpeg" alt="Mapa completo da ilha de Chroma Blade da Praia ao Templo Ancestral" loading="lazy">
+          </div>
+        </div>
+
+        <div id="characters-grid" class="grid-3" aria-live="polite"></div>
+
+        <details class="stone-card spoiler-details">
+          <summary data-i18n="story.spoilerSummary">Spoiler do Templo Ancestral: A verdade por trás da Chroma Blade</summary>
+          <div class="spoiler-body">
+            <p data-i18n-html="story.spoilerP1Html">
+              No topo do Templo Ancestral, Elaine confronta sua antiga sacerdotisa <strong>Lifa</strong>, que tomou a Chroma Blade e as joias evoluídas em revolta na ilha. Após Lara e Alana derrotarem Lifa em batalha, revela-se que a maldição e a manipulação vieram de um <strong>feiticeiro oculto vindo de fora da ilha</strong>, cujo alvo sempre foram as Joias Elementais.
+            </p>
+            <p style="margin-bottom:0;" data-i18n-html="story.spoilerP2Html">
+              Com o feiticeiro misterioso escapando com as joias, Elaine deixa o chamado para a segunda temporada: <em>“Lara, Alana e Lifa: agora só unidas vocês poderão detê-lo. As joias nas mãos de um mago colocam todo o nosso mundo em perigo!”</em>
+            </p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 7 BIOMAS & CHEFES -->
+    <section id="biomas" class="section">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow" data-i18n="biomes.eyebrow">Jornada pela Ilha</span>
+          <h2 class="section-title" data-i18n="biomes.title">Os 7 Biomas da Ilha</h2>
+          <p class="section-lead" data-i18n="biomes.lead">
+            Da areia clara da Praia até as runas do Templo Ancestral, cada região traz novos tipos de slimes, despertares de poderes e um guardião desafiador.
+          </p>
+        </header>
+
+        <div id="biomes-grid" class="grid-3"></div>
+      </div>
+    </section>
+
+    <!-- MECÂNICAS, TUTORIAL & SIMULADOR 5x5 -->
+    <section id="mecanicas" class="section">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow" data-i18n="mech.eyebrow">Guia Tático Completo</span>
+          <h2 class="section-title" data-i18n="mech.title">Mecânicas de Combate &amp; Simulador 5×5</h2>
+          <p class="section-lead" data-i18n="mech.lead">
+            Aprenda cada regra oficial de <code>combat.cfg</code>, domine as armas de Relâmpago e Gelo, conheça todos os slimes e chefes e teste tudo ao vivo no tabuleiro interativo.
+          </p>
+        </header>
+
+        <div class="stone-card gold-frame tutorial-panel">
+          <div class="tutorial-tabs" role="tablist" aria-label="Capítulos do tutorial de Chroma Blade">
+            <button type="button" class="tab-btn" role="tab" id="tab-cycle" aria-selected="true" aria-controls="panel-cycle" data-tutorial-tab="cycle" data-i18n="tab.cycle">1. Ciclo Elemental</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-special" aria-selected="false" aria-controls="panel-special" data-tutorial-tab="special" data-i18n="tab.special">2. Especial (2s) &amp; Crítico</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-slimes" aria-selected="false" aria-controls="panel-slimes" data-tutorial-tab="slimes" data-i18n="tab.slimes">3. Slimes Fora do Ciclo</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-unlocks" aria-selected="false" aria-controls="panel-unlocks" data-tutorial-tab="unlocks" data-i18n="tab.unlocks">4. Raio, Gelo &amp; Anji</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-bosses" aria-selected="false" aria-controls="panel-bosses" data-tutorial-tab="bosses" data-i18n="tab.bosses">5. Chefes &amp; Roleta 12h</button>
+          </div>
+
+          <!-- Painel 1: Ciclo Elemental -->
+          <div id="panel-cycle" role="tabpanel" aria-labelledby="tab-cycle" data-tutorial-panel="cycle">
+            <h3 class="biome-title" data-i18n="cycle.title">Ciclo Principal: Fogo → Terra → Vento → Água → Fogo</h3>
+            <p class="section-lead" style="margin-top:0.35rem;" data-i18n-html="cycle.leadHtml">
+              Slimes básicos possuem <strong>5 HP</strong>. Quando um slime cai, outro da reserva ocupa a mesma posição até zerar o tabuleiro 5×5 e a reserva. Ao acertar com vantagem (<strong>-5</strong>), todos os <strong>8 vizinhos</strong> (incluindo diagonais) do mesmo elemento levam <strong>respingo (-3)</strong>!
+            </p>
+            <div class="matchup-grid">
+              <div class="matchup-card is-win">
+                <div class="pair-visual">
+                  <img class="pixel-art" src="./assets/img/chroma-blade/hud/fire_gem_40.png" alt="Joia de Fogo">
+                  <span class="pair-arrow">&gt;</span>
+                  <img class="pixel-art" src="./assets/img/chroma-blade/slimes/earth_0.png" alt="Slime de Terra">
+                </div>
+                <p class="pair-title" data-i18n="cycle.c1Title">Fogo vence Terra (-5)</p>
+                <p class="pair-note" data-i18n="cycle.c1Note">Derruba em 1 golpe + respingo (-3) nos vizinhos de Terra.</p>
+              </div>
+              <div class="matchup-card is-win">
+                <div class="pair-visual">
+                  <img class="pixel-art" src="./assets/img/chroma-blade/hud/earth_gem_40.png" alt="Joia de Terra">
+                  <span class="pair-arrow">&gt;</span>
+                  <img class="pixel-art" src="./assets/img/chroma-blade/slimes/wind_0.png" alt="Slime de Vento">
+                </div>
+                <p class="pair-title" data-i18n="cycle.c2Title">Terra vence Vento (-5)</p>
+                <p class="pair-note" data-i18n="cycle.c2Note">Derruba em 1 golpe + respingo (-3) nos vizinhos de Vento.</p>
+              </div>
+              <div class="matchup-card is-win">
+                <div class="pair-visual">
+                  <img class="pixel-art" src="./assets/img/chroma-blade/hud/wind_gem_40.png" alt="Joia de Vento">
+                  <span class="pair-arrow">&gt;</span>
+                  <img class="pixel-art" src="./assets/img/chroma-blade/slimes/water_0.png" alt="Slime de Água">
+                </div>
+                <p class="pair-title" data-i18n="cycle.c3Title">Vento vence Água (-5)</p>
+                <p class="pair-note" data-i18n="cycle.c3Note">Derruba em 1 golpe + respingo (-3) nos vizinhos de Água.</p>
+              </div>
+              <div class="matchup-card is-win">
+                <div class="pair-visual">
+                  <img class="pixel-art" src="./assets/img/chroma-blade/hud/water_gem_40.png" alt="Joia de Água">
+                  <span class="pair-arrow">&gt;</span>
+                  <img class="pixel-art" src="./assets/img/chroma-blade/slimes/fire_0.png" alt="Slime de Fogo">
+                </div>
+                <p class="pair-title" data-i18n="cycle.c4Title">Água vence Fogo (-5)</p>
+                <p class="pair-note" data-i18n="cycle.c4Note">Derruba em 1 golpe + respingo (-3) nos vizinhos de Fogo.</p>
+              </div>
+            </div>
+            <div class="grid-2" style="margin-top:0.85rem;">
+              <div class="matchup-card is-neutral">
+                <p class="pair-title" data-i18n="cycle.neutralTitle">Outro elemento: Dano Neutro (-3)</p>
+                <p class="pair-note" data-i18n="cycle.neutralNote">Exemplo: Fogo em Água ou Fogo em Vento causa 3 de dano e soma 3 pontos, sem respingo.</p>
+              </div>
+              <div class="matchup-card is-zero">
+                <p class="pair-title" data-i18n="cycle.zeroTitle">Mesmo elemento: Desvantagem (0)</p>
+                <p class="pair-note" data-i18n="cycle.zeroNote">Exemplo: Fogo em Fogo causa 0 de dano e 0 pontos — desperdiça um ataque!</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Painel 2: Especial & Crítico -->
+          <div id="panel-special" role="tabpanel" aria-labelledby="tab-special" data-tutorial-panel="special" hidden>
+            <h3 class="biome-title" data-i18n="special.title">Golpe Especial (Segurar 2s) &amp; Crítico de 25% (2×)</h3>
+            <div class="grid-2" style="margin-top:0.9rem;">
+              <div class="matchup-card">
+                <div class="pair-visual">
+                  <img class="pixel-art" src="./assets/img/chroma-blade/characters/elf_fire_attack.png" alt="Lara em ataque">
+                  <img class="pixel-art" src="./assets/img/chroma-blade/characters/semihuman_fire_attack.png" alt="Alana em ataque">
+                </div>
+                <p class="pair-title" data-i18n="special.c1Title">Como disparar o Especial</p>
+                <p class="pair-note" data-i18n-html="special.c1NoteHtml">
+                  Escolha a joia com vantagem no tabuleiro e <strong>segure a heroína por 2 segundos</strong>. O especial consome <strong>1 estrela</strong>, atinge <strong>todos os slimes visíveis</strong> ao mesmo tempo (sem respingo) usando a tabela normal da joia equipada.
+                </p>
+              </div>
+              <div class="matchup-card">
+                <div class="pair-visual">
+                  <img class="pixel-art" src="./assets/img/chroma-blade/hud/level_lifes.png" alt="Vidas da fase">
+                  <img class="pixel-art" src="./assets/img/chroma-blade/hud/fire_gem_40.png" alt="Joia evoluída">
+                </div>
+                <p class="pair-title" data-i18n="special.c2Title">Crítico (25% de chance = 2×)</p>
+                <p class="pair-note" data-i18n-html="special.c2NoteHtml">
+                  Tanto ataques normais quanto especiais têm <strong>25% de chance crítica</strong>, dobrando todo o dano (5 vira <strong>10</strong>, 3 vira <strong>6</strong>, Anji 4 vira <strong>8</strong>). Você começa a aventura com 3 vidas por tentativa e amplia para <strong>5 vidas</strong> conforme avança na campanha.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Painel 3: Slimes Fora do Ciclo -->
+          <div id="panel-slimes" role="tabpanel" aria-labelledby="tab-slimes" data-tutorial-panel="slimes" hidden>
+            <h3 class="biome-title" data-i18n="slimes.title">Todos os 13 Slimes da Campanha</h3>
+            <p class="section-lead" style="margin-top:0.35rem;" data-i18n="slimes.lead">
+              Slimes fora do ciclo nunca geram respingo nos vizinhos. Confira a vida e a fraqueza exata de cada tipo:
+            </p>
+            <div id="slime-dex-grid" class="slime-dex-grid"></div>
+          </div>
+
+          <!-- Painel 4: Relâmpago, Gelo e Anji -->
+          <div id="panel-unlocks" role="tabpanel" aria-labelledby="tab-unlocks" data-tutorial-panel="unlocks" hidden>
+            <h3 class="biome-title" data-i18n="unlocks.title">Armas Extras &amp; Aliada Anji</h3>
+            <p class="section-lead" style="margin-top:0.35rem;" data-i18n-html="unlocks.leadHtml">
+              Com todas as joias despertadas, a barra inferior exibe os elementos na ordem real: <strong>[Raio, Gelo, Fogo, Água, Terra, Vento]</strong>. Relâmpago e Gelo usam apenas 2 faixas de dano — nunca dão 0!
+            </p>
+            <div class="grid-3" style="margin-top:1rem;">
+              <div class="matchup-card is-win">
+                <div class="pair-visual">
+                  <img class="pixel-art" src="./assets/img/chroma-blade/hud/lightning_gem_40.png" alt="Joia de Relâmpago">
+                  <span class="pair-arrow">&gt;</span>
+                  <img class="pixel-art" src="./assets/img/chroma-blade/slimes/water_0.png" alt="Água">
+                  <img class="pixel-art" src="./assets/img/chroma-blade/slimes/wind_0.png" alt="Vento">
+                </div>
+                <p class="pair-title" data-i18n="unlocks.c1Title">Relâmpago (Caverna)</p>
+                <p class="pair-note" data-i18n-html="unlocks.c1NoteHtml"><strong>-5</strong> + respingo <strong>-3</strong> em Água e Vento; <strong>-3</strong> em todos os demais alvos (Pedra, Joias, Fogo, Terra, etc.).</p>
+              </div>
+              <div class="matchup-card is-win">
+                <div class="pair-visual">
+                  <img class="pixel-art" src="./assets/img/chroma-blade/hud/ice_gem_40.png" alt="Joia de Gelo">
+                  <span class="pair-arrow">&gt;</span>
+                  <img class="pixel-art" src="./assets/img/chroma-blade/slimes/fire_0.png" alt="Fogo">
+                  <img class="pixel-art" src="./assets/img/chroma-blade/slimes/earth_0.png" alt="Terra">
+                </div>
+                <p class="pair-title" data-i18n="unlocks.c2Title">Gelo (Vulcão)</p>
+                <p class="pair-note" data-i18n-html="unlocks.c2NoteHtml"><strong>-5</strong> + respingo <strong>-3</strong> em Fogo e Terra; <strong>-3</strong> em todos os demais alvos (nunca 0 de dano).</p>
+              </div>
+              <div class="matchup-card">
+                <div class="pair-visual">
+                  <img class="pixel-art" src="./assets/img/chroma-blade/hud/anji_face.png" alt="Anji">
+                  <span class="pair-arrow">&gt;</span>
+                  <img class="pixel-art" src="./assets/img/chroma-blade/slimes/gem_purple_0.png" alt="Slime Joia">
+                </div>
+                <p class="pair-title" data-i18n="unlocks.c3Title">Anji — Luz Pura (Cachoeira)</p>
+                <p class="pair-note" data-i18n-html="unlocks.c3NoteHtml">Não usa joia: causa <strong>4</strong> (<strong>8</strong> crítico) em qualquer slime, ou <strong>20</strong> (<strong>40</strong> crítico) no especial em chefes compatíveis da metade final da jornada.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Painel 5: Chefes & Roleta -->
+          <div id="panel-bosses" role="tabpanel" aria-labelledby="tab-bosses" data-tutorial-panel="bosses" hidden>
+            <h3 class="biome-title" data-i18n="bosses.title">Os 7 Chefes &amp; Roleta de Bônus (12h)</h3>
+            <p class="section-lead" style="margin-top:0.35rem;" data-i18n-html="bosses.leadHtml">
+              Todos os chefes têm <strong>30% de chance de esquiva/erro</strong> nos ataques normais — e <strong>Lifa</strong> também pode defender <strong>30% dos golpes especiais</strong>.
+            </p>
+            <div class="table-scroll">
+              <table class="rpg-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="bosses.thBoss">Chefe</th>
+                    <th data-i18n="bosses.thRegion">Região</th>
+                    <th data-i18n="bosses.thHp">Vida</th>
+                    <th data-i18n="bosses.thDodge">Esquiva</th>
+                    <th data-i18n="bosses.thWeakness">Fraquezas e Danos</th>
+                  </tr>
+                </thead>
+                <tbody id="bosses-table-body"></tbody>
+              </table>
+            </div>
+
+            <div style="margin-top:1.35rem;">
+              <h4 class="biome-title" style="font-size:0.96rem;margin-bottom:0.45rem;" data-i18n="roulette.title">Roleta de Bônus (Disponível a cada 12 horas)</h4>
+              <div id="roulette-prizes-grid" class="slime-dex-grid"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SIMULADOR INTERATIVO 5x5 -->
+        <div id="combat-simulator" class="stone-card gold-frame simulator-shell">
+          <div class="simulator-top">
+            <div>
+              <span class="eyebrow" style="margin-bottom:0.3rem;" data-i18n="sim.eyebrow">Laboratório Tático Interativo</span>
+              <h3 class="biome-title" data-i18n="sim.title">Simulador de Combate 5×5</h3>
+            </div>
+            <div>
+              <label for="sim-scenario-select" class="sr-only">Cenário do simulador</label>
+              <select id="sim-scenario-select" class="btn btn-secondary btn-sm" data-sim-scenario>
+                <option value="beach" data-i18n="sim.scenarioBeach">Cenário: Praia (Ciclo Básico)</option>
+                <option value="savanna" data-i18n="sim.scenarioSavanna">Cenário: Savana (Pedra &amp; Vegetal)</option>
+                <option value="cave" data-i18n="sim.scenarioCave">Cenário: Caverna (Joias &amp; Raio)</option>
+                <option value="vulcan" data-i18n="sim.scenarioVulcan">Cenário: Vulcão (Lava &amp; Gelo)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="simulator-layout">
+            <div>
+              <div class="sim-controls-group">
+                <div>
+                  <span class="sim-label" data-i18n="sim.step1">1. Escolha a Heroína</span>
+                  <div class="hero-picker" data-sim-heroes></div>
+                </div>
+                <div>
+                  <span class="sim-label" data-i18n="sim.step2">2. Equipe uma Joia (ordem real da barra)</span>
+                  <div class="gem-bar" data-sim-gems></div>
+                </div>
+                <div class="sim-action-bar">
+                  <button type="button" class="btn btn-primary btn-sm" data-sim-special data-i18n="sim.btnSpecial">★ Golpe Especial (Segurar 2s)</button>
+                  <button type="button" class="btn btn-secondary btn-sm sim-toggle-btn" data-sim-crit aria-pressed="false" data-i18n="sim.critReal">Crítico: Real (25%)</button>
+                  <button type="button" class="btn btn-secondary btn-sm" data-sim-reset data-i18n="sim.btnReset">Reiniciar Tabuleiro</button>
+                </div>
+              </div>
+
+              <div class="sim-preview-box" data-sim-preview aria-live="polite"></div>
+
+              <div class="sim-log-box">
+                <span class="sim-label" style="margin-bottom:0.25rem;" data-i18n="sim.logLabel">Registro de Combate</span>
+                <ul class="sim-log-list" data-sim-log></ul>
+              </div>
+            </div>
+
+            <div class="sim-board-wrap">
+              <div class="sim-hud-strip" data-sim-hud></div>
+              <div class="sim-grid" data-sim-grid role="grid" aria-label="Tabuleiro interativo 5 por 5 de slimes"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA DE PÔSTERES E CAPTURAS -->
+    <section id="posteres" class="section">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow" data-i18n="gallery.eyebrow">Mídia Oficial</span>
+          <h2 class="section-title" data-i18n="gallery.title">Galeria de Pôsteres &amp; Capturas</h2>
+          <p class="section-lead" data-i18n="gallery.lead">
+            Todos os 7 pôsteres promocionais e 8 capturas oficiais de Chroma Blade. Clique em qualquer arte para abrir em tela ampla com navegação por teclado (Esc, ←, →).
+          </p>
+        </header>
+
+        <div class="gallery-filters" role="group" aria-label="Filtrar galeria">
+          <button type="button" class="btn btn-secondary btn-sm" data-gallery-filter="all" aria-pressed="true" data-i18n="gallery.all">Todos (15)</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-gallery-filter="poster" aria-pressed="false" data-i18n="gallery.posters">Pôsteres (7)</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-gallery-filter="screenshot" aria-pressed="false" data-i18n="gallery.screenshots">Capturas (8)</button>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- PORTFÓLIO DO ESTÚDIO WYVERN SENPAI -->
+    <section id="projetos" class="section">
+      <div class="container">
+        <header class="section-header">
+          <span class="eyebrow" data-i18n="projects.eyebrow">Wyvern Senpai Studio</span>
+          <h2 class="section-title" data-i18n="projects.title">Baixar Versão Completa &amp; Projetos</h2>
+          <p class="section-lead" data-i18n-html="projects.leadHtml">
+            Experimente os primeiros capítulos direto no navegador ou escaneie o QR Code abaixo para acompanhar o lançamento completo de <strong>Chroma Blade</strong> na Google Play.
+          </p>
+        </header>
+
+        <div class="qr-download-card" style="margin-bottom:1.5rem;">
+          <div class="qr-box">
+            <img class="pixel-art" src="./assets/img/chroma-blade/qrcode-google-play.png" alt="QR Code da página de Chroma Blade na Google Play Store" width="152" height="152">
+          </div>
+          <div class="qr-meta">
+            <span class="badge badge-gold" style="margin-bottom:0.45rem;" data-i18n="qr.badge">Google Play • Teste Fechado (Lançamento 15/12/2026)</span>
+            <h3 data-i18n="qr.title">Chroma Blade no Android (Campanha Completa)</h3>
+            <p data-i18n-html="qr.descHtml">
+              Atualmente em fase final de <strong>teste fechado</strong>, com lançamento público marcado para <strong>15/12</strong> na Google Play. Escaneie o QR Code para conferir a página oficial da versão completa (todos os 7 biomas, <strong>Anji</strong>, <strong>Relâmpago</strong>, <strong>Gelo</strong> e a batalha final contra <strong>Lifa</strong>) enquanto experimenta a demo no navegador!
+            </p>
+            <div class="hero-actions" style="margin:0;">
+              <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=br.com.wyvernsenpai.chromablade" target="_blank" rel="noopener noreferrer" data-i18n="qr.btnStore">Abrir Google Play Store →</a>
+              <a class="btn btn-secondary btn-sm" href="./chromablade/play.html" data-i18n="qr.btnDemo">Jogar Demo Web</a>
+              <a class="btn btn-secondary btn-sm" href="./chromablade/privacy.html" data-i18n="qr.btnPrivacy">Política de Privacidade (Google Play)</a>
+            </div>
+          </div>
+        </div>
+
+        <div id="studio-projects-grid" class="grid-3"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div id="gallery-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-dialog">
+      <div class="lightbox-top">
+        <div>
+          <h3 id="lightbox-title" class="biome-title" data-lb-title></h3>
+          <p class="gallery-card-meta" data-lb-subtitle></p>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" data-lb-close aria-label="Fechar" data-i18n="gallery.close">✕ Fechar</button>
+      </div>
+      <figure class="lightbox-figure">
+        <img src="" alt="" data-lb-img>
+      </figure>
+      <div class="lightbox-footer">
+        <span class="badge badge-gold" data-lb-counter>1 / 15</span>
+        <div style="display:flex;gap:0.5rem;">
+          <button type="button" class="btn btn-secondary btn-sm" data-lb-prev data-i18n="gallery.prev">← Anterior</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-lb-next data-i18n="gallery.next">Próximo →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <strong style="font-family:var(--font-display);color:var(--gold-bright);">WYVERN SENPAI STUDIO</strong>
+          <p style="color:var(--text-secondary);font-size:0.9rem;margin:0.5rem 0 0;" data-i18n-html="footer.studioDescHtml">
+            Jogos autorais em pixel art 16-bits. Desenvolvimento: <strong>Augusto Lemes</strong> • Trilha sonora de Chroma Blade: <strong>Luciano Ferrer</strong> (<code>@gatoajatox</code>).
+          </p>
+        </div>
+        <div>
+          <strong style="font-size:0.9rem;color:var(--text-primary);">Chroma Blade</strong>
+          <ul class="footer-links" style="margin-top:0.5rem;">
+            <li><a href="./chromablade/index.html" data-i18n="nav.hub">Hub de Chroma Blade</a></li>
+            <li><a href="./chromablade/play.html" data-i18n="nav.playBrowser">Jogar no Navegador (9:16)</a></li>
+            <li><a href="./chromablade/privacy.html" data-i18n="footer.linkPrivacyGame">Política de Privacidade (Chroma Blade)</a></li>
+            <li><a href="./privacy.html" data-i18n="footer.linkPrivacyStudio">Política de Privacidade (Estúdio / Google Play)</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong style="font-size:0.9rem;color:var(--text-primary);" data-i18n="footer.colNav">Navegação</strong>
+          <ul class="footer-links" style="margin-top:0.5rem;">
+            <li><a href="#historia" data-i18n="nav.storyFull">História &amp; Personagens</a></li>
+            <li><a href="#mecanicas" data-i18n="nav.mechanicsFull">Mecânicas &amp; Simulador</a></li>
+            <li><a href="#posteres" data-i18n="nav.postersFull">Pôsteres &amp; Capturas</a></li>
+            <li><a href="#projetos" data-i18n="nav.projectsFull">Projetos do Estúdio</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Wyvern Senpai Studio — wyvernsenpai.com.br</span>
+        <span><span data-i18n="footer.package">Pacote Android:</span> <code>br.com.wyvernsenpai.chromablade</code></span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./assets/js/site.js"></script>
+</body>
+</html>
