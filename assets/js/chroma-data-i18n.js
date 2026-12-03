@@ -3,9 +3,9 @@
  * Mantém fidelidade absoluta às regras de combate e sem números de níveis.
  */
 
-import { DATA_ES, DATA_FR } from "./i18n-fr-es.js";
-import { DATA_JA, DATA_KO } from "./i18n-ja-ko.js";
-import { DATA_TH, DATA_VI, DATA_FIL, DATA_ID, DATA_HI } from "./i18n-sea-hi.js";
+import { DATA_ES, DATA_FR } from "./i18n-fr-es.js?v=20261203b";
+import { DATA_JA, DATA_KO } from "./i18n-ja-ko.js?v=20261203b";
+import { DATA_TH, DATA_VI, DATA_FIL, DATA_ID, DATA_HI } from "./i18n-sea-hi.js?v=20261203b";
 
 const PT_BR = {
   projects: {
@@ -86,6 +86,9 @@ const PT_BR = {
     ["Pôster — Vulcão & Pássaro de Fogo", "Confronto ardente nas terras vulcânicas antes do Templo Ancestral."],
     ["Pôster — Confronto contra Lifa", "A sacerdotisa elfa negra empunhando a Chroma Blade no Templo Ancestral."],
     ["Pôster — O Chamado Elemental", "Arte chave de campanha destacando o brilho das joias."],
+    ["Pôster — Alana no Templo Ancestral", "A guerreira do povo fera em combate com suas adagas de fogo nas ruínas rúnicas."],
+    ["Pôster — Lara na Caverna de Cristais", "A arqueira dos elfos superiores disparando a flecha de raios entre os cristais coloridos."],
+    ["Pôster — Anji no Vulcão", "O espírito da luz liberando seu rugido luminoso em meio às rochas e à lava do vulcão."],
     ["Tela Inicial — Chroma Blade", "Abertura oficial 16-bits em 360×640 retrato."],
     ["Mapa da Ilha", "Trilha completa da Praia até o Templo Ancestral."],
     ["Praia — Tabuleiro 5×5 de Slimes", "Combate tático com joias elementais, combos e respingos."],
@@ -176,6 +179,9 @@ const EN = {
     ["Poster — Volcano & Fire Bird", "Blazing confrontation before the Ancient Temple."],
     ["Poster — Clash Against Lifa", "The dark elf priestess wielding the Chroma Blade."],
     ["Poster — The Elemental Call", "Key campaign art spotlighting the elemental gems."],
+    ["Poster — Alana in the Ancient Temple", "The beastfolk warrior unleashing twin fiery daggers among the glowing runes."],
+    ["Poster — Lara in the Crystal Cave", "The high elf archer drawing a blazing lightning arrow amid glowing crystals."],
+    ["Poster — Anji in the Volcano", "The spirit of light unleashing a radiant roar across glowing magma rocks."],
     ["Title Screen — Chroma Blade", "Official 16-bit opening in 360×640 portrait."],
     ["Island Map", "Full trail from the sunlit Beach to the Ancient Temple."],
     ["Beach — 5×5 Slime Board", "Tactical combat with elemental gems, combos, and splash hits."],

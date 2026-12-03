@@ -3,9 +3,9 @@
  * Mesma lista e regras de detecção de LocaleManager (scripts/locale_manager.gd).
  */
 
-import { UI_ES, UI_ES_MX, UI_ES_ES, UI_FR } from "./i18n-fr-es.js";
-import { UI_JA, UI_KO } from "./i18n-ja-ko.js";
-import { UI_TH, UI_VI, UI_FIL, UI_ID, UI_HI } from "./i18n-sea-hi.js";
+import { UI_ES, UI_ES_MX, UI_ES_ES, UI_FR } from "./i18n-fr-es.js?v=20261203b";
+import { UI_JA, UI_KO } from "./i18n-ja-ko.js?v=20261203b";
+import { UI_TH, UI_VI, UI_FIL, UI_ID, UI_HI } from "./i18n-sea-hi.js?v=20261203b";
 
 export const STORAGE_KEY = "wyvern_site_locale";
 export const DEFAULT_LOCALE = "en";
@@ -267,8 +267,8 @@ const pt_BR = {
   "gallery.eyebrow": "Galeria do Jogo",
   "gallery.title": "Pôsteres & Capturas Oficiais",
   "gallery.lead": "Artes promocionais criadas para o projeto e capturas reais de gameplay em 360×640 retrato. Clique em qualquer item para ampliar no lightbox.",
-  "gallery.all": "Todos (15)",
-  "gallery.posters": "Pôsteres (7)",
+  "gallery.all": "Todos (18)",
+  "gallery.posters": "Pôsteres (10)",
   "gallery.screenshots": "Capturas (8)",
   "gallery.badgePoster": "Pôster",
   "gallery.badgeScreenshot": "Captura",
@@ -501,8 +501,8 @@ const en = {
   "gallery.eyebrow": "Game Gallery",
   "gallery.title": "Official Posters & Screenshots",
   "gallery.lead": "Promotional artwork and real 360×640 portrait gameplay screenshots. Click any item to open the lightbox.",
-  "gallery.all": "All (15)",
-  "gallery.posters": "Posters (7)",
+  "gallery.all": "All (18)",
+  "gallery.posters": "Posters (10)",
   "gallery.screenshots": "Screenshots (8)",
   "gallery.badgePoster": "Poster",
   "gallery.badgeScreenshot": "Screenshot",
