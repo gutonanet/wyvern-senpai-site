@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /chromablade/play/
+
+Sitemap: https://wyvernsenpai.com.br/sitemap.xml
