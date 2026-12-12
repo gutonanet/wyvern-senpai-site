@@ -3,15 +3,15 @@
  * Mantém fidelidade absoluta às regras de combate e sem números de níveis.
  */
 
-import { DATA_ES, DATA_FR } from "./i18n-fr-es.js?v=20261203b";
-import { DATA_JA, DATA_KO } from "./i18n-ja-ko.js?v=20261203b";
-import { DATA_TH, DATA_VI, DATA_FIL, DATA_ID, DATA_HI } from "./i18n-sea-hi.js?v=20261203b";
+import { DATA_ES, DATA_FR } from "./i18n-fr-es.js?v=20261212";
+import { DATA_JA, DATA_KO } from "./i18n-ja-ko.js?v=20261212";
+import { DATA_TH, DATA_VI, DATA_FIL, DATA_ID, DATA_HI } from "./i18n-sea-hi.js?v=20261212";
 
 const PT_BR = {
   projects: {
-    cbStatus: "Em Teste Fechado • Lançamento 15/12",
-    cbPlatforms: ["Web (Demo)", "Android (Campanha Completa • 15/12)"],
-    cbTagline: "Lidere Lara, Alana e Anji por 7 biomas para recuperar a lendária Chroma Blade. Jogue a demo gratuita do início da jornada no navegador enquanto a versão completa entra em fase final para o lançamento em 15/12.",
+    cbStatus: "Já Disponível na Google Play!",
+    cbPlatforms: ["Android (Google Play • Completo)", "Web (Demo)"],
+    cbTagline: "Lidere Lara, Alana e Anji por 7 biomas para recuperar a lendária Chroma Blade. Já lançado oficialmente na Google Play para Android, com demo gratuita do início da jornada direto no navegador!",
     s2Title: "Chroma Blade — Temporada 2",
     s2Status: "Em planejamento",
     s2Genre: "Puzzle RPG Elemental",
@@ -89,6 +89,7 @@ const PT_BR = {
     ["Pôster — Alana no Templo Ancestral", "A guerreira do povo fera em combate com suas adagas de fogo nas ruínas rúnicas."],
     ["Pôster — Lara na Caverna de Cristais", "A arqueira dos elfos superiores disparando a flecha de raios entre os cristais coloridos."],
     ["Pôster — Anji no Vulcão", "O espírito da luz liberando seu rugido luminoso em meio às rochas e à lava do vulcão."],
+    ["Pôster de Lançamento — Agradecimento aos Testadores", "Elaine, Lara, Alana e Lifa reunidas em agradecimento especial a todos os testadores que ajudaram Chroma Blade a chegar à Google Play."],
     ["Tela Inicial — Chroma Blade", "Abertura oficial 16-bits em 360×640 retrato."],
     ["Mapa da Ilha", "Trilha completa da Praia até o Templo Ancestral."],
     ["Praia — Tabuleiro 5×5 de Slimes", "Combate tático com joias elementais, combos e respingos."],
@@ -102,9 +103,9 @@ const PT_BR = {
 
 const EN = {
   projects: {
-    cbStatus: "Closed Testing • Launches Dec 15",
-    cbPlatforms: ["Web (Demo)", "Android (Full Campaign • Dec 15)"],
-    cbTagline: "Lead Lara, Alana, and Anji across 7 biomes to recover the legendary Chroma Blade. Play the free opening browser demo while the full Android campaign nears its December 15 launch.",
+    cbStatus: "Available Now on Google Play!",
+    cbPlatforms: ["Android (Google Play • Full Game)", "Web (Demo)"],
+    cbTagline: "Lead Lara, Alana, and Anji across 7 biomes to recover the legendary Chroma Blade. Now officially launched on Google Play for Android, plus a free opening demo right in your browser!",
     s2Title: "Chroma Blade — Season 2",
     s2Status: "In planning",
     s2Genre: "Elemental Puzzle RPG",
@@ -182,6 +183,7 @@ const EN = {
     ["Poster — Alana in the Ancient Temple", "The beastfolk warrior unleashing twin fiery daggers among the glowing runes."],
     ["Poster — Lara in the Crystal Cave", "The high elf archer drawing a blazing lightning arrow amid glowing crystals."],
     ["Poster — Anji in the Volcano", "The spirit of light unleashing a radiant roar across glowing magma rocks."],
+    ["Launch Poster — Thank You Playtesters", "Elaine, Lara, Alana, and Lifa together to thank every playtester who helped bring Chroma Blade to Google Play."],
     ["Title Screen — Chroma Blade", "Official 16-bit opening in 360×640 portrait."],
     ["Island Map", "Full trail from the sunlit Beach to the Ancient Temple."],
     ["Beach — 5×5 Slime Board", "Tactical combat with elemental gems, combos, and splash hits."],

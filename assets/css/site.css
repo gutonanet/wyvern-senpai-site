@@ -1544,6 +1544,58 @@ select {
   color: var(--gold-bright);
 }
 
+/* Card de Agradecimento aos Testadores */
+.thanks-card {
+  display: grid;
+  gap: 1.25rem;
+  align-items: center;
+  padding: 1.25rem;
+}
+
+@media (min-width: 720px) {
+  .thanks-card {
+    grid-template-columns: minmax(220px, 310px) minmax(0, 1fr);
+    gap: 1.75rem;
+    padding: 1.5rem;
+  }
+}
+
+.thanks-poster-wrap {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 310px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 2px solid var(--border-gold);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+  background: var(--bg-deep);
+}
+
+.thanks-poster-wrap img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.thanks-meta {
+  min-width: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.thanks-meta h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  color: var(--gold-bright);
+  font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+  line-height: 1.3;
+}
+
+.thanks-meta p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
 .qr-meta p {
   margin: 0 0 0.75rem;
   font-size: 0.9rem;

@@ -4,7 +4,7 @@
  * scripts/combat_rules.gd, scripts/grid_state.gd e scripts/level_config.gd.
  */
 
-import { getLocaleDataPack } from "./chroma-data-i18n.js?v=20261203b";
+import { getLocaleDataPack } from "./chroma-data-i18n.js?v=20261212";
 
 export function getStudioProjects(locale) {
   const p = getLocaleDataPack(locale).projects;
@@ -211,6 +211,7 @@ const GALLERY_META = [
   { category: "poster", src: "img/chroma-blade/posters/poster_alana_templo.jpeg" },
   { category: "poster", src: "img/chroma-blade/posters/poster_lara_caverna.jpeg" },
   { category: "poster", src: "img/chroma-blade/posters/poster_anji_vulcan.jpeg" },
+  { category: "poster", src: "img/chroma-blade/posters/poster_agradecimento_testadores.jpeg" },
   { category: "screenshot", src: "img/chroma-blade/screenshots/01_start_screen.png" },
   { category: "screenshot", src: "img/chroma-blade/screenshots/02_island_map.png" },
   { category: "screenshot", src: "img/chroma-blade/screenshots/03_beach_slime_puzzle.png" },

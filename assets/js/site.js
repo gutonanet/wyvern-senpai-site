@@ -10,7 +10,7 @@ import {
   getSlimes,
   getStudioProjects,
   getWeapons,
-} from "./chroma-data.js?v=20261203b";
+} from "./chroma-data.js?v=20261212";
 import {
   applyDomTranslations,
   detectInitialLocale,
@@ -18,7 +18,7 @@ import {
   initLanguagePicker,
   setActiveLocale,
   t,
-} from "./site-i18n.js?v=20261203b";
+} from "./site-i18n.js?v=20261212";
 
 const assetBase = document.body.dataset.assetBase || "./assets/";
 const rootBase = document.body.dataset.rootBase || "./";
